@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Khayal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Global Hearts Layer (shows on ALL pages) -->
+    <div id="globalHearts"></div>
+
+    <!-- Background Stars -->
+    <div id="stars-container"></div>
+
+    <!-- MUSIC -->
+    <audio id="bgMusic" loop>
+        <source src="music/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- PAGE 1 -->
+    <section id="page1" class="page active">
+        <div class="profile-card">
+
+            <div id="flipCard" class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="images/profile.jpg" alt="Profile">
+                    </div>
+                    <div class="flip-card-back">
+                        <h1>A&K</h1>
+                    </div>
+                </div>
+            </div>
+
+            <h1 class="welcome-title">Welcome Khayal</h1>
+            <button id="startBtn" class="modern-btn">Click Here</button>
+
+        </div>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section id="page2" class="page">
+        <div class="question-box">
+            <h1>Do you know someone called Mjoodi?</h1>
+            <div class="buttons">
+                <button id="yesBtn" class="modern-btn">YES</button>
+                <button id="noBtn" class="modern-btn">NO</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE 3 — Photo Rain -->
+    <section id="page3" class="page">
+        <div id="photoRain"></div>
+    </section>
+
+    <!-- PAGE 4 — Quiz -->
+    <section id="page4" class="page">
+        <div class="question-box">
+            <h1>How many times do I think about you each day?</h1>
+            <div class="answer-grid">
+                <button class="answer modern-btn" data-wrong>10 Times</button>
+                <button class="answer modern-btn" data-wrong>50 Times</button>
+                <button class="answer modern-btn" data-wrong>100 Times</button>
+                <button class="answer modern-btn" id="correctAnswer">More Than That</button>
+            </div>
+            <h2 id="answerResult"></h2>
+        </div>
+    </section>
+
+    <!-- PAGE 5 — Gift -->
+    <section id="page5" class="page">
+        <div class="gift-container">
+            <div id="giftBox">🎁</div>
+            <div id="hiddenMessage">
+                <h2>The truth is...</h2>
+                <p>You are one of the few people who can change my entire day with just a single message.</p>
+                <button id="nextBtn" class="modern-btn">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE 6 — Final -->
+    <section id="page6" class="page">
+        <div id="finalEffects"></div>
+        <div class="final-message">
+            <h1>Khayal ❤️</h1>
+            <p>Thank you for being here.</p>
+            <span>Made With Love By Mjoodi</span>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
